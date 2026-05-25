@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>STUDENT FUTURE Admin</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./src/styles.css" />
+  </head>
+  <body class="admin-body">
+    <main class="admin-root">
+      <section id="admin-login" class="admin-login-shell">
+        <div class="admin-login-card reveal">
+          <span class="eyebrow-chip accent-chip">Admin dashboard</span>
+          <h1>Manage STUDENT FUTURE with a clean SaaS control room</h1>
+          <p>
+            Orders, analytics, inventory, offers, WhatsApp support and delivery operations are organized into a single responsive system.
+          </p>
+          <form id="admin-login-form" class="admin-login-form">
+            <label>
+              <span>Email</span>
+              <input type="email" required placeholder="admin@studentfuture.in" />
+            </label>
+            <label>
+              <span>Password</span>
+              <input type="password" required placeholder="Enter password" />
+            </label>
+            <button class="button button-primary button-block" type="submit">Sign in to dashboard</button>
+          </form>
+          <div class="login-helper">
+            <span>Demo UI only</span>
+            <strong>Use any valid email and password to enter</strong>
+          </div>
+        </div>
+      </section>
+
+      <section id="admin-dashboard" class="admin-dashboard-shell" hidden>
+        <div id="admin-sidebar-backdrop" class="panel-backdrop admin-sidebar-backdrop"></div>
+        <aside id="admin-sidebar" class="admin-sidebar">
+          <div class="sidebar-brand">
+            <span class="brand-mark">SF</span>
+            <div>
+              <strong>STUDENT FUTURE</strong>
+              <span>Premium admin suite</span>
+            </div>
+          </div>
+          <nav class="sidebar-nav">
+            <button class="sidebar-link active" data-section="overview" type="button">Overview</button>
+            <button class="sidebar-link" data-section="orders" type="button">Orders</button>
+            <button class="sidebar-link" data-section="inventory" type="button">Inventory</button>
+            <button class="sidebar-link" data-section="catalog" type="button">Catalog & offers</button>
+            <button class="sidebar-link" data-section="logistics" type="button">Logistics</button>
+            <button class="sidebar-link" data-section="customers" type="button">Customers</button>
+            <button class="sidebar-link" data-section="support" type="button">Support</button>
+            <button class="sidebar-link" data-section="payments" type="button">Payments</button>
+            <button class="sidebar-link" data-section="settings" type="button">Settings</button>
+          </nav>
+          <div class="sidebar-footer">
+            <button id="logout-button" class="button button-secondary button-block" type="button">Log out</button>
+          </div>
+        </aside>
+
+        <div class="admin-main">
+          <header class="admin-topbar">
+            <div>
+              <span class="eyebrow-chip">Control center</span>
+              <h2>Academic commerce operations</h2>
+            </div>
+            <div class="admin-topbar-actions">
+              <button id="mobile-sidebar-toggle" class="button button-secondary" type="button">Menu</button>
+              <button id="theme-toggle" class="button button-secondary" type="button">Dark mode</button>
+              <a class="button button-primary" href="./index.html">Open storefront</a>
+            </div>
+          </header>
+
+          <section data-admin-section="overview" class="admin-section">
+            <div id="metric-grid" class="metric-grid"></div>
+            <div class="dashboard-grid">
+              <article class="dashboard-card reveal">
+                <div class="card-headline">
+                  <strong>Revenue overview</strong>
+                  <span>Last 6 months</span>
+                </div>
+                <div id="revenue-chart" class="revenue-chart"></div>
+              </article>
+              <article class="dashboard-card reveal">
+                <div class="card-headline">
+                  <strong>Notifications</strong>
+                  <span>Operational updates</span>
+                </div>
+                <div id="notification-list" class="notification-list"></div>
+              </article>
+            </div>
+          </section>
+
+          <section data-admin-section="orders" class="admin-section" hidden>
+            <div class="dashboard-card reveal">
+              <div class="card-headline">
+                <div>
+                  <strong>Order management</strong>
+                  <span id="order-summary">0 orders in view</span>
+                </div>
+                <button id="export-orders" class="button button-secondary" type="button">Export orders</button>
+              </div>
+              <div class="toolbar-grid">
+                <label class="search-input">
+                  <span class="sr-only">Search orders</span>
+                  <input id="order-search" type="search" placeholder="Search by ID, customer, zone or payment" />
+                </label>
+                <label class="select-input">
+                  <span class="sr-only">Filter status</span>
+                  <select id="order-status-filter">
+                    <option>All</option>
+                    <option>Pending</option>
+                    <option>Packed</option>
+                    <option>Shipped</option>
+                    <option>Out for Delivery</option>
+                    <option>Delivered</option>
+                  </select>
+                </label>
+              </div>
+              <div class="table-wrap">
+                <table class="data-table">
+                  <thead>
+                    <tr>
+                      <th>Order ID</th>
+                      <th>Customer</th>
+                      <th>Zone</th>
+                      <th>Items</th>
+                      <th>Total</th>
+                      <th>Status</th>
+                      <th>Payment</th>
+                    </tr>
+                  </thead>
+                  <tbody id="orders-body"></tbody>
+                </table>
+              </div>
+            </div>
+          </section>
+
+          <section data-admin-section="inventory" class="admin-section" hidden>
+            <div class="dashboard-card reveal">
+              <div class="card-headline">
+                <strong>Inventory management</strong>
+                <span>Stock, thresholds and reorder visibility</span>
+              </div>
+              <div class="table-wrap">
+                <table class="data-table">
+                  <thead>
+                    <tr>
+                      <th>SKU</th>
+                      <th>Product</th>
+                      <th>Category</th>
+                      <th>Stock</th>
+                      <th>Threshold</th>
+                      <th>Health</th>
+                    </tr>
+                  </thead>
+                  <tbody id="inventory-body"></tbody>
+                </table>
+              </div>
+            </div>
+          </section>
+
+          <section data-admin-section="catalog" class="admin-section" hidden>
+            <div class="dashboard-grid">
+              <article class="dashboard-card reveal">
+                <div class="card-headline">
+                  <strong>Catalog & content modules</strong>
+                  <span>Upload, offers and campaign controls</span>
+                </div>
+                <div id="management-grid" class="mini-grid"></div>
+              </article>
+              <article class="dashboard-card reveal">
+                <div class="card-headline">
+                  <strong>Coupon management</strong>
+                  <span>Top performing promotion rules</span>
+                </div>
+                <div id="coupon-grid" class="coupon-grid"></div>
+              </article>
+            </div>
+          </section>
+
+          <section data-admin-section="logistics" class="admin-section" hidden>
+            <div class="dashboard-grid">
+              <article class="dashboard-card reveal">
+                <div class="card-headline">
+                  <strong>Delivery management</strong>
+                  <span>Partner assignment and live capacity</span>
+                </div>
+                <div id="partner-grid" class="mini-grid"></div>
+              </article>
+              <article class="dashboard-card reveal">
+                <div class="card-headline">
+                  <strong>Zone configuration</strong>
+                  <span>Charges, addresses and ETA rules</span>
+                </div>
+                <div class="settings-card">
+                  <div class="settings-fields">
+                    <label><span>Jainamore charge</span><input type="text" value="Free above ₹799" /></label>
+                    <label><span>Phusro charge</span><input type="text" value="₹39 standard" /></label>
+                    <label><span>Bokaro/Chas charge</span><input type="text" value="₹59 to ₹69" /></label>
+                    <label><span>Same-day cutoff</span><input type="text" value="6:00 PM" /></label>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <section data-admin-section="customers" class="admin-section" hidden>
+            <div class="dashboard-card reveal">
+              <div class="card-headline">
+                <strong>Customer database</strong>
+                <span>Parents, institutions and aspirants</span>
+              </div>
+              <div id="customer-grid" class="mini-grid"></div>
+            </div>
+          </section>
+
+          <section data-admin-section="support" class="admin-section" hidden>
+            <div class="dashboard-grid">
+              <article class="dashboard-card reveal">
+                <div class="card-headline">
+                  <strong>Chat support management</strong>
+                  <span>Structured SLA-based responses</span>
+                </div>
+                <div class="mini-grid">
+                  <article class="mini-card">
+                    <strong>WhatsApp queue</strong>
+                    <p>31 new inquiries, 4 urgent school-list requests, avg. reply time 4m 12s.</p>
+                  </article>
+                  <article class="mini-card">
+                    <strong>Templates</strong>
+                    <p>Bundle quote, stock confirmation, delivery ETA and coupon share responses.</p>
+                  </article>
+                  <article class="mini-card">
+                    <strong>Notifications</strong>
+                    <p>Auto-alert admins when school season volume or missed messages increase.</p>
+                  </article>
+                </div>
+              </article>
+              <article class="dashboard-card reveal">
+                <div class="card-headline">
+                  <strong>WhatsApp integration section</strong>
+                  <span>Quick order routing and escalation</span>
+                </div>
+                <div class="settings-card">
+                  <div class="settings-fields">
+                    <label><span>Primary WhatsApp number</span><input type="text" value="+91 84345 31720" /></label>
+                    <label><span>Quick order label</span><input type="text" value="Order on WhatsApp" /></label>
+                    <label><span>Escalation window</span><input type="text" value="5 minutes" /></label>
+                    <label><span>Response owner</span><input type="text" value="Support desk" /></label>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <section data-admin-section="payments" class="admin-section" hidden>
+            <div class="dashboard-grid">
+              <article class="dashboard-card reveal">
+                <div class="card-headline">
+                  <strong>Payment management</strong>
+                  <span>Channel mix and checkout readiness</span>
+                </div>
+                <div id="payment-rows" class="payment-rows"></div>
+              </article>
+              <article class="dashboard-card reveal">
+                <div class="card-headline">
+                  <strong>Settlement controls</strong>
+                  <span>Gateway, COD and reconciliation UI</span>
+                </div>
+                <div class="mini-grid">
+                  <article class="mini-card">
+                    <strong>UPI settlements</strong>
+                    <p>Daily automated payouts with success monitoring and exception alerts.</p>
+                  </article>
+                  <article class="mini-card">
+                    <strong>COD policy</strong>
+                    <p>Enabled selectively for trusted zones and repeat customers.</p>
+                  </article>
+                  <article class="mini-card">
+                    <strong>Refund queue</strong>
+                    <p>2 pending reimbursements awaiting payment confirmation review.</p>
+                  </article>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <section data-admin-section="settings" class="admin-section" hidden>
+            <div class="dashboard-card reveal">
+              <div class="card-headline">
+                <strong>Settings</strong>
+                <span>Store profile, delivery rules and checkout configuration</span>
+              </div>
+              <div id="settings-grid" class="settings-grid"></div>
+            </div>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="./src/admin.js"></script>
+  </body>
+</html>

@@ -1,0 +1,571 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>STUDENT FUTURE | Every Class. Every Book.</title>
+    <meta
+      name="description"
+      content="STUDENT FUTURE is a premium academic bookstore and delivery platform for school books, competition books, stationery and academic supplies."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./src/styles.css" />
+  </head>
+  <body>
+    <div id="preloader" class="preloader">
+      <div class="preloader-mark">
+        <span>STUDENT FUTURE</span>
+        <strong>Every Class. Every Book.</strong>
+      </div>
+    </div>
+
+    <div class="noise-layer"></div>
+
+    <header class="site-header">
+      <div class="container header-shell">
+        <a class="brand" href="#top">
+          <span class="brand-mark">SF</span>
+          <div>
+            <strong>STUDENT FUTURE</strong>
+            <span>Every Class. Every Book.</span>
+          </div>
+        </a>
+        <nav class="desktop-nav" id="nav-links"></nav>
+        <div class="header-actions">
+          <button
+            class="button button-secondary mobile-menu-button"
+            type="button"
+            id="mobile-menu-toggle"
+            aria-expanded="false"
+            aria-controls="mobile-nav-panel"
+          >
+            Menu
+          </button>
+          <a class="button button-secondary" href="./admin.html">Admin</a>
+          <button class="button button-primary" data-panel-target="cart-panel">
+            Cart <span class="cart-dot" data-cart-count>0</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div id="mobile-nav-backdrop" class="panel-backdrop mobile-nav-backdrop"></div>
+    <aside id="mobile-nav-panel" class="mobile-nav-panel" aria-hidden="true">
+      <div class="panel-header">
+        <div>
+          <span class="eyebrow-chip">Navigation</span>
+          <h3>Browse STUDENT FUTURE</h3>
+        </div>
+        <button class="icon-button" data-close-mobile-nav aria-label="Close navigation">✕</button>
+      </div>
+      <nav id="mobile-nav-links" class="mobile-nav-links"></nav>
+      <div class="mobile-nav-actions">
+        <a class="button button-secondary button-block" href="./admin.html">Open admin dashboard</a>
+        <a class="button button-primary button-block" href="https://wa.me/918434531720" target="_blank" rel="noopener">
+          WhatsApp order
+        </a>
+      </div>
+    </aside>
+
+    <main id="top">
+      <section class="hero-section">
+        <div class="container hero-grid">
+          <div class="hero-copy reveal">
+            <span class="eyebrow-chip">Premium academic commerce platform</span>
+            <div class="discount-banner">
+              <span>School Opening Offers Live</span>
+              <strong>Up to 22% off bundle orders</strong>
+            </div>
+            <h1>Books, supplies and doorstep delivery designed for the school year ahead.</h1>
+            <p>
+              STUDENT FUTURE brings textbooks, competition prep, stationery and home delivery into one
+              calm, trusted platform for students, parents and institutions.
+            </p>
+            <form id="hero-search" class="hero-search">
+              <label>
+                <span class="sr-only">Search books or classes</span>
+                <input
+                  type="search"
+                  name="search"
+                  placeholder="Search by class, board, exam or title"
+                  aria-label="Search by class, board, exam or title"
+                />
+              </label>
+              <button class="button button-primary" type="submit">Search collection</button>
+            </form>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#featured">Start shopping</a>
+              <a class="button button-secondary" href="#contact">Talk to support</a>
+            </div>
+            <div class="hero-trust" id="trust-grid"></div>
+          </div>
+
+          <div class="hero-visual reveal">
+            <div class="glass-panel hero-card-primary">
+              <span class="eyebrow-chip accent-chip">Delivery ready</span>
+              <h2>Same-day delivery across Jainamore and nearby zones</h2>
+              <p>Smart cart summaries, couponing, tracking, and WhatsApp-assisted ordering for urgent needs.</p>
+              <div class="hero-card-stats">
+                <article>
+                  <strong>CBSE</strong>
+                  <span>Core curriculum</span>
+                </article>
+                <article>
+                  <strong>JEE / NEET</strong>
+                  <span>Competition prep</span>
+                </article>
+                <article>
+                  <strong>Supplies</strong>
+                  <span>Stationery and files</span>
+                </article>
+              </div>
+            </div>
+            <div class="hero-floating-card">
+              <span>Today’s high-demand list</span>
+              <ul>
+                <li>Class 10 Maths Master Set</li>
+                <li>NEET Biology Revision Pack</li>
+                <li>Premium Stationery Kit</li>
+              </ul>
+            </div>
+            <div class="hero-delivery-chip">
+              <strong>WhatsApp quick order</strong>
+              <span>Reply time under 5 minutes during store hours</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container feature-ribbon reveal">
+          <article>
+            <strong>School books</strong>
+            <span>Nursery to Class 12 with board-wise sorting</span>
+          </article>
+          <article>
+            <strong>Competition books</strong>
+            <span>JEE, NEET, UPSC, SSC, Banking and Olympiads</span>
+          </article>
+          <article>
+            <strong>Organized ordering</strong>
+            <span>Cart, checkout, coupons, tracking and WhatsApp support</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="classes">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span class="eyebrow-chip">Shop by class</span>
+            <h2>Structured browsing for every stage of learning</h2>
+            <p>From Nursery activity kits to Class 12 board prep, browse by grade with clean category mapping.</p>
+          </div>
+          <div id="class-grid" class="class-grid"></div>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="competition">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span class="eyebrow-chip accent-chip">Competition shelves</span>
+            <h2>Focused resources for high-stakes preparation</h2>
+            <p>Premium exam stacks for JEE, NEET, UPSC, SSC, Banking, Olympiads and government exams.</p>
+          </div>
+          <div id="exam-grid" class="exam-grid"></div>
+        </div>
+      </section>
+
+      <section class="section" id="featured">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span class="eyebrow-chip">Featured books</span>
+            <h2>High-trust academic picks with pricing clarity</h2>
+            <p>Every card includes pricing, discount, availability, quick order and cart action for a clean buying flow.</p>
+          </div>
+          <div class="catalog-toolbar reveal">
+            <div>
+              <strong id="catalog-count">0 curated picks</strong>
+              <p id="catalog-state">Filter by class, board, competition or collection</p>
+            </div>
+            <div class="catalog-tools">
+              <label class="search-input">
+                <span class="sr-only">Search catalog</span>
+                <input id="catalog-search" type="search" placeholder="Search featured inventory" />
+              </label>
+              <div class="tab-row">
+                <button class="catalog-tab active" data-tab="all" type="button">All</button>
+                <button class="catalog-tab" data-tab="bestseller" type="button">Bestsellers</button>
+                <button class="catalog-tab" data-tab="discount" type="button">Discounted</button>
+                <button class="catalog-tab" data-tab="recent" type="button">Recently added</button>
+              </div>
+            </div>
+          </div>
+          <div class="filter-chip-row reveal">
+            <button class="filter-chip active" type="button" data-filter="All">All</button>
+            <button class="filter-chip" type="button" data-filter="School Books">School Books</button>
+            <button class="filter-chip" type="button" data-filter="Competition Books">Competition Books</button>
+            <button class="filter-chip" type="button" data-filter="Academic Supplies">Academic Supplies</button>
+            <button class="filter-chip" type="button" data-filter="CBSE">CBSE</button>
+            <button class="filter-chip" type="button" data-filter="ICSE">ICSE</button>
+          </div>
+          <div class="mobile-filter-bar reveal">
+            <span>Filter</span>
+            <strong id="mobile-filter-label">All</strong>
+          </div>
+          <div id="product-grid" class="product-grid"></div>
+        </div>
+      </section>
+
+      <section class="section section-alt">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span class="eyebrow-chip">Offers & discounts</span>
+            <h2>Seasonal promotions without overwhelming the experience</h2>
+            <p>Promotional layers are clean, focused and tied to real purchase moments like session openings and exam cycles.</p>
+          </div>
+          <div id="offer-grid" class="offer-grid"></div>
+        </div>
+      </section>
+
+      <section class="section" id="delivery">
+        <div class="container delivery-layout">
+          <div class="delivery-copy reveal">
+            <span class="eyebrow-chip accent-chip">Delivery system</span>
+            <h2>Fast, visible fulfilment from store shelf to doorstep</h2>
+            <p>
+              Delivery zones, dispatch expectations and tracking language are surfaced clearly so families know what
+              happens after checkout.
+            </p>
+            <div id="delivery-grid" class="delivery-grid"></div>
+          </div>
+          <div class="delivery-preview reveal">
+            <div class="glass-panel preview-card">
+              <h3>Order tracking preview</h3>
+              <div class="preview-status">
+                <span>Order SF-10828</span>
+                <strong>Out for Delivery</strong>
+              </div>
+              <ul>
+                <li>Pickup packed at Jainamore store</li>
+                <li>Delivery partner assigned automatically</li>
+                <li>Estimated arrival shared on WhatsApp and SMS</li>
+              </ul>
+            </div>
+            <div class="preview-card secondary">
+              <strong>Coverage</strong>
+              <p>Jainamore, Phusro, Bokaro, Chas and nearby educational hubs.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span class="eyebrow-chip">Why choose us</span>
+            <h2>A bookstore platform built around trust and operational clarity</h2>
+          </div>
+          <div class="value-grid">
+            <article class="value-card reveal">
+              <strong>Trusted by students and parents</strong>
+              <p>Board-aligned curation and quick access to required books without guesswork.</p>
+            </article>
+            <article class="value-card reveal">
+              <strong>Large inventory depth</strong>
+              <p>School books, competition books, files, notebooks and practical supplies under one roof.</p>
+            </article>
+            <article class="value-card reveal">
+              <strong>Quick delivery</strong>
+              <p>Same-day or next-day turnaround designed for last-minute academic needs.</p>
+            </article>
+            <article class="value-card reveal">
+              <strong>Reliable support</strong>
+              <p>Structured checkout plus WhatsApp-assisted help for bundle clarification and stock queries.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span class="eyebrow-chip">Testimonials</span>
+            <h2>What students, parents and institutions notice first</h2>
+          </div>
+          <div id="testimonial-grid" class="testimonial-grid"></div>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="tracking">
+        <div class="container tracking-layout">
+          <div class="tracking-panel reveal">
+            <span class="eyebrow-chip accent-chip">Live order tracking</span>
+            <h2>Track fulfilment with simple, human status updates</h2>
+            <label class="search-input">
+              <span class="sr-only">Track order</span>
+              <input id="tracking-input" type="text" placeholder="Enter an order ID like SF-10828" />
+            </label>
+            <div class="tracking-meta">
+              <span>Tracking order</span>
+              <strong id="tracking-order-id">SF-10828</strong>
+            </div>
+            <div class="tracking-meta">
+              <span>Estimated delivery</span>
+              <strong id="tracking-eta">Today, 6:30 PM</strong>
+            </div>
+          </div>
+          <div id="tracking-steps" class="tracking-steps reveal"></div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container whatsapp-strip reveal">
+          <div>
+            <span class="eyebrow-chip">WhatsApp quick order</span>
+            <h2>Need help finding the exact school list or exam title?</h2>
+            <p>Start a quick order on WhatsApp for stock checks, bundle guidance and faster inquiry support.</p>
+          </div>
+          <a class="button button-primary" href="https://wa.me/918434531720" target="_blank" rel="noopener">
+            Order on WhatsApp
+          </a>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="contact">
+        <div class="container contact-layout">
+          <div class="contact-copy reveal">
+            <span class="eyebrow-chip">Contact</span>
+            <h2>Reach the store with the channel that fits your day</h2>
+            <div class="contact-list">
+              <article>
+                <strong>Phone</strong>
+                <a href="tel:+918434531720">+91 84345 31720</a>
+              </article>
+              <article>
+                <strong>WhatsApp</strong>
+                <a href="https://wa.me/918434531720" target="_blank" rel="noopener">+91 84345 31720</a>
+              </article>
+              <article>
+                <strong>Email</strong>
+                <span>Coming soon</span>
+              </article>
+              <article>
+                <strong>Address</strong>
+                <span>Vreeza Complex, Near Hotel Picnic, Phusro Road, Jainamore, Bokaro, Jharkhand</span>
+              </article>
+            </div>
+            <div class="social-placeholder">
+              <span>Instagram</span>
+              <span>X</span>
+              <span>Facebook</span>
+            </div>
+          </div>
+          <div class="contact-card reveal">
+            <form id="contact-form" class="contact-form">
+              <label>
+                <span>Name</span>
+                <input name="name" type="text" required placeholder="Enter your name" />
+              </label>
+              <label>
+                <span>Phone</span>
+                <input name="phone" type="tel" required placeholder="+91" />
+              </label>
+              <label>
+                <span>Inquiry</span>
+                <textarea
+                  name="message"
+                  rows="4"
+                  required
+                  placeholder="Tell us the class, board or book list you need"
+                ></textarea>
+              </label>
+              <button class="button button-primary" type="submit">Send inquiry</button>
+            </form>
+            <p id="contact-feedback" class="helper-text">
+              Inquiries open in WhatsApp with your details pre-filled for faster support.
+            </p>
+            <div class="map-card">
+              <iframe
+                title="Student Future location"
+                src="https://www.google.com/maps?q=Vreeza%20Complex%2C%20Near%20Hotel%20Picnic%2C%20Phusro%20Road%2C%20Jainamore%2C%20Bokaro%2C%20Jharkhand&output=embed"
+                loading="lazy"
+              ></iframe>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <a class="brand footer-brand" href="#top">
+            <span class="brand-mark">SF</span>
+            <div>
+              <strong>STUDENT FUTURE</strong>
+              <span>Every Class. Every Book.</span>
+            </div>
+          </a>
+          <p>
+            A premium bookstore and academic supply destination designed for professional ordering and trusted delivery.
+          </p>
+        </div>
+        <div>
+          <strong>Quick links</strong>
+          <a href="#classes">Shop by class</a>
+          <a href="#competition">Competition books</a>
+          <a href="#featured">Featured books</a>
+          <a href="#tracking">Track order</a>
+        </div>
+        <div>
+          <strong>Policies</strong>
+          <a href="#contact">Shipping policy</a>
+          <a href="#contact">Returns and support</a>
+          <a href="#contact">Privacy policy</a>
+        </div>
+        <div>
+          <strong>Contact</strong>
+          <a href="tel:+918434531720">+91 84345 31720</a>
+          <a href="https://wa.me/918434531720" target="_blank" rel="noopener">WhatsApp</a>
+          <span>Vreeza Complex, Jainamore, Bokaro</span>
+        </div>
+      </div>
+    </footer>
+
+    <a class="whatsapp-float" href="https://wa.me/918434531720" target="_blank" rel="noopener">WhatsApp</a>
+
+    <div id="panel-backdrop" class="panel-backdrop"></div>
+
+    <aside id="cart-panel" class="side-panel">
+      <div class="panel-header">
+        <div>
+          <span class="eyebrow-chip">Cart</span>
+          <h3>Your academic picks</h3>
+        </div>
+        <button class="icon-button" data-close-panel aria-label="Close cart">✕</button>
+      </div>
+      <div id="cart-items" class="cart-items"></div>
+      <div class="coupon-bar">
+        <label class="search-input">
+          <span class="sr-only">Coupon</span>
+          <input id="coupon-input" type="text" placeholder="Enter coupon code" />
+        </label>
+        <button id="apply-coupon" class="button button-secondary" type="button">Apply</button>
+      </div>
+      <p id="coupon-feedback" class="helper-text">Enter a coupon to apply savings.</p>
+      <div class="summary-box">
+        <div class="summary-row">
+          <span>Subtotal</span>
+          <strong id="cart-subtotal">₹0</strong>
+        </div>
+        <div class="summary-row">
+          <span>Delivery</span>
+          <strong id="cart-delivery">₹0</strong>
+        </div>
+        <div class="summary-row">
+          <span>Discount</span>
+          <strong id="cart-discount">₹0</strong>
+        </div>
+        <div class="summary-row total">
+          <span>Total</span>
+          <strong id="cart-total">₹0</strong>
+        </div>
+      </div>
+      <button id="proceed-checkout" class="button button-primary button-block" type="button">Proceed to checkout</button>
+    </aside>
+
+    <aside id="checkout-panel" class="side-panel checkout-panel">
+      <div class="panel-header">
+        <div>
+          <span class="eyebrow-chip accent-chip">Checkout</span>
+          <h3>Delivery and payment</h3>
+        </div>
+        <button class="icon-button" data-close-panel aria-label="Close checkout">✕</button>
+      </div>
+      <div class="checkout-layout">
+        <form id="checkout-form" class="checkout-form">
+          <label>
+            <span>Full name</span>
+            <input name="name" type="text" required placeholder="Student or parent name" />
+          </label>
+          <label>
+            <span>Phone number</span>
+            <input name="phone" type="tel" required placeholder="+91 84345 31720" />
+          </label>
+          <label>
+            <span>Delivery zone</span>
+            <select name="zone" id="delivery-zone" required>
+              <option value="Jainamore">Jainamore</option>
+              <option value="Phusro">Phusro</option>
+              <option value="Bokaro Steel City">Bokaro Steel City</option>
+              <option value="Chas">Chas</option>
+            </select>
+          </label>
+          <label>
+            <span>Delivery address</span>
+            <textarea name="address" rows="4" required placeholder="Full address with landmark"></textarea>
+          </label>
+          <fieldset class="payment-options">
+            <legend>Payment method</legend>
+            <label class="payment-option">
+              <input type="radio" name="payment" value="UPI" required checked />
+              <span>UPI</span>
+            </label>
+            <label class="payment-option">
+              <input type="radio" name="payment" value="Card" />
+              <span>Card</span>
+            </label>
+            <label class="payment-option">
+              <input type="radio" name="payment" value="Cash on Delivery" />
+              <span>Cash on Delivery</span>
+            </label>
+          </fieldset>
+          <button id="checkout-trigger" class="button button-primary button-block" type="submit">Place secure order</button>
+        </form>
+        <div class="checkout-summary-card">
+          <h4>Order summary</h4>
+          <div id="checkout-summary" class="checkout-summary"></div>
+          <div class="summary-box compact">
+            <div class="summary-row">
+              <span>Estimated delivery charge</span>
+              <strong id="checkout-delivery">₹0</strong>
+            </div>
+            <div class="summary-row total">
+              <span>Payable total</span>
+              <strong id="checkout-grand-total">₹0</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <div id="order-confirmation" class="confirmation-modal">
+      <div class="confirmation-card">
+        <span class="eyebrow-chip accent-chip">Order confirmed</span>
+        <h3>Your order is successfully placed.</h3>
+        <p>
+          Order <strong id="confirmation-order">SF-00000</strong> is now in process. We’ll keep the delivery status
+          updated in the tracking panel and on WhatsApp.
+        </p>
+        <div class="confirmation-details">
+          <article>
+            <span>Total paid</span>
+            <strong id="confirmation-total">₹0</strong>
+          </article>
+          <article>
+            <span>Estimated arrival</span>
+            <strong id="confirmation-eta">Today</strong>
+          </article>
+        </div>
+        <button id="confirmation-close" class="button button-primary" type="button">Continue browsing</button>
+      </div>
+    </div>
+
+    <script type="module" src="./src/storefront.js"></script>
+  </body>
+</html>

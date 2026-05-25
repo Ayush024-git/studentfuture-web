@@ -1,0 +1,405 @@
+export const navLinks = [
+  { label: "Classes", href: "#classes" },
+  { label: "Competition", href: "#competition" },
+  { label: "Featured", href: "#featured" },
+  { label: "Delivery", href: "#delivery" },
+  { label: "Tracking", href: "#tracking" },
+  { label: "Contact", href: "#contact" },
+];
+
+export const trustIndicators = [
+  { value: "12k+", label: "Families served across Bokaro & nearby zones" },
+  { value: "3,500+", label: "Academic titles and supply SKUs available" },
+  { value: "45 min", label: "Average dispatch prep for ready-to-ship orders" },
+];
+
+export const classCategories = [
+  { id: "nursery", label: "Nursery", subtitle: "Foundational readers, tracing, phonics", accent: "emerald" },
+  { id: "kg", label: "KG", subtitle: "Activity books, handwriting and concept kits", accent: "sky" },
+  { id: "class-1", label: "Class 1", subtitle: "Literacy, numeracy and workbook sets", accent: "slate" },
+  { id: "class-2", label: "Class 2", subtitle: "Concept boosters with practice material", accent: "emerald" },
+  { id: "class-3", label: "Class 3", subtitle: "Board-aligned texts and notebooks", accent: "sky" },
+  { id: "class-4", label: "Class 4", subtitle: "Core textbooks and assessment helpers", accent: "slate" },
+  { id: "class-5", label: "Class 5", subtitle: "Skill builders and subject bundles", accent: "emerald" },
+  { id: "class-6", label: "Class 6", subtitle: "Middle school foundation series", accent: "sky" },
+  { id: "class-7", label: "Class 7", subtitle: "Reference books and lab supplies", accent: "slate" },
+  { id: "class-8", label: "Class 8", subtitle: "Advanced workbooks and project kits", accent: "emerald" },
+  { id: "class-9", label: "Class 9", subtitle: "Board prep with guided notes", accent: "sky" },
+  { id: "class-10", label: "Class 10", subtitle: "Exam-focused textbooks and question banks", accent: "slate" },
+  { id: "class-11", label: "Class 11", subtitle: "Senior secondary streams and entrance prep", accent: "emerald" },
+  { id: "class-12", label: "Class 12", subtitle: "Boards, practical files and revision packs", accent: "sky" },
+];
+
+export const examCategories = [
+  { id: "jee", label: "JEE", subtitle: "PCM mastery sets, PYQs and test series", seats: "480+ titles" },
+  { id: "neet", label: "NEET", subtitle: "PCB modules, NCERT boosters and mocks", seats: "420+ titles" },
+  { id: "upsc", label: "UPSC", subtitle: "GS manuals, optional guidance and current affairs", seats: "290+ titles" },
+  { id: "ssc", label: "SSC", subtitle: "Quant, reasoning, English and practice books", seats: "230+ titles" },
+  { id: "banking", label: "Banking", subtitle: "PO, clerk and aptitude prep bundles", seats: "180+ titles" },
+  { id: "olympiads", label: "Olympiads", subtitle: "NSTSE, IMO, NSO and advanced challenge books", seats: "140+ titles" },
+];
+
+export const products = [
+  {
+    id: "cbse-class10-maths",
+    name: "CBSE Class 10 Maths Master Set",
+    category: "Class 10",
+    board: "CBSE",
+    type: "bestseller",
+    collection: "School Books",
+    price: 1499,
+    oldPrice: 1899,
+    availability: "In Stock",
+    badge: "Bestseller",
+    rating: 4.9,
+    delivery: "Same-day in Jainamore",
+    accent: ["#10B981", "#1E293B"],
+  },
+  {
+    id: "icse-class8-science",
+    name: "ICSE Class 8 Integrated Science Pack",
+    category: "Class 8",
+    board: "ICSE",
+    type: "recent",
+    collection: "School Books",
+    price: 1180,
+    oldPrice: 1340,
+    availability: "In Stock",
+    badge: "Recently Added",
+    rating: 4.7,
+    delivery: "Next-day dispatch",
+    accent: ["#38BDF8", "#1E293B"],
+  },
+  {
+    id: "state-class5-combo",
+    name: "State Board Class 5 Complete Combo",
+    category: "Class 5",
+    board: "State Board",
+    type: "discount",
+    collection: "School Books",
+    price: 920,
+    oldPrice: 1160,
+    availability: "Limited",
+    badge: "18% Off",
+    rating: 4.6,
+    delivery: "Dispatch in 6 hours",
+    accent: ["#10B981", "#38BDF8"],
+  },
+  {
+    id: "nursery-phonics-kit",
+    name: "Nursery Phonics & Tracing Kit",
+    category: "Nursery",
+    board: "Pre-Primary",
+    type: "bestseller",
+    collection: "School Books",
+    price: 780,
+    oldPrice: 940,
+    availability: "In Stock",
+    badge: "Parent Favorite",
+    rating: 4.9,
+    delivery: "Same-day in Bokaro",
+    accent: ["#F59E0B", "#10B981"],
+  },
+  {
+    id: "kg-activity-bundle",
+    name: "KG Activity Book Bundle",
+    category: "KG",
+    board: "Pre-Primary",
+    type: "recent",
+    collection: "School Books",
+    price: 860,
+    oldPrice: 990,
+    availability: "In Stock",
+    badge: "New Term Pick",
+    rating: 4.8,
+    delivery: "Dispatch in 4 hours",
+    accent: ["#38BDF8", "#0F172A"],
+  },
+  {
+    id: "jee-physics-advanced",
+    name: "JEE Advanced Physics Problem Vault",
+    category: "JEE",
+    board: "Competition",
+    type: "bestseller",
+    collection: "Competition Books",
+    price: 1325,
+    oldPrice: 1599,
+    availability: "In Stock",
+    badge: "Top Rated",
+    rating: 4.9,
+    delivery: "Next-day dispatch",
+    accent: ["#1E293B", "#38BDF8"],
+  },
+  {
+    id: "neet-biology-elite",
+    name: "NEET Biology Elite Revision Set",
+    category: "NEET",
+    board: "Competition",
+    type: "discount",
+    collection: "Competition Books",
+    price: 1195,
+    oldPrice: 1495,
+    availability: "In Stock",
+    badge: "20% Off",
+    rating: 4.8,
+    delivery: "Dispatch in 8 hours",
+    accent: ["#10B981", "#065F46"],
+  },
+  {
+    id: "upsc-gs-manual",
+    name: "UPSC GS Foundation Manual 2026",
+    category: "UPSC",
+    board: "Competition",
+    type: "recent",
+    collection: "Competition Books",
+    price: 1670,
+    oldPrice: 1890,
+    availability: "Limited",
+    badge: "Fresh Stock",
+    rating: 4.7,
+    delivery: "Ships tomorrow",
+    accent: ["#1E3A8A", "#1E293B"],
+  },
+  {
+    id: "ssc-complete-mains",
+    name: "SSC CGL Complete Mains Handbook",
+    category: "SSC",
+    board: "Competition",
+    type: "discount",
+    collection: "Competition Books",
+    price: 980,
+    oldPrice: 1240,
+    availability: "In Stock",
+    badge: "Saver Pack",
+    rating: 4.6,
+    delivery: "Dispatch in 5 hours",
+    accent: ["#334155", "#38BDF8"],
+  },
+  {
+    id: "banking-aptitude-pack",
+    name: "Banking Aptitude Smart Prep Pack",
+    category: "Banking",
+    board: "Competition",
+    type: "recent",
+    collection: "Competition Books",
+    price: 1040,
+    oldPrice: 1210,
+    availability: "In Stock",
+    badge: "High Demand",
+    rating: 4.5,
+    delivery: "Dispatch in 7 hours",
+    accent: ["#10B981", "#1E293B"],
+  },
+  {
+    id: "olympiad-maths-lab",
+    name: "Olympiad Maths Challenge Lab",
+    category: "Olympiads",
+    board: "Competition",
+    type: "bestseller",
+    collection: "Competition Books",
+    price: 910,
+    oldPrice: 1099,
+    availability: "In Stock",
+    badge: "Student Pick",
+    rating: 4.8,
+    delivery: "Same-day dispatch",
+    accent: ["#F97316", "#1E293B"],
+  },
+  {
+    id: "class12-practical-file-set",
+    name: "Class 12 Practical File & Record Set",
+    category: "Class 12",
+    board: "CBSE/State Board",
+    type: "discount",
+    collection: "Academic Supplies",
+    price: 640,
+    oldPrice: 820,
+    availability: "In Stock",
+    badge: "School Opening Offer",
+    rating: 4.7,
+    delivery: "Delivered by evening",
+    accent: ["#38BDF8", "#0F172A"],
+  },
+  {
+    id: "premium-stationery-kit",
+    name: "Premium Stationery Success Kit",
+    category: "Stationery",
+    board: "Academic Supplies",
+    type: "bestseller",
+    collection: "Academic Supplies",
+    price: 595,
+    oldPrice: 745,
+    availability: "In Stock",
+    badge: "Bundle Deal",
+    rating: 4.8,
+    delivery: "Same-day dispatch",
+    accent: ["#10B981", "#38BDF8"],
+  },
+  {
+    id: "class11-commerce-ledger-pack",
+    name: "Class 11 Commerce Ledger & Notes Pack",
+    category: "Class 11",
+    board: "CBSE/ICSE",
+    type: "recent",
+    collection: "School Books",
+    price: 1150,
+    oldPrice: 1280,
+    availability: "Limited",
+    badge: "Fresh Arrival",
+    rating: 4.6,
+    delivery: "Dispatch in 10 hours",
+    accent: ["#1E293B", "#10B981"],
+  },
+  {
+    id: "govt-exam-current-affairs",
+    name: "Government Exam Current Affairs Digest",
+    category: "Govt Exams",
+    board: "Competition",
+    type: "recent",
+    collection: "Competition Books",
+    price: 420,
+    oldPrice: 520,
+    availability: "In Stock",
+    badge: "Monthly Edition",
+    rating: 4.5,
+    delivery: "Dispatch in 3 hours",
+    accent: ["#475569", "#10B981"],
+  },
+];
+
+export const offerCards = [
+  {
+    label: "School Opening Discount",
+    headline: "Up to 22% off on full class book bundles",
+    detail: "Best for early session shopping across Nursery to Class 12.",
+    coupon: "OPENING22",
+  },
+  {
+    label: "Competition Prep Week",
+    headline: "Flat 15% savings on JEE, NEET and SSC combos",
+    detail: "Auto-applies on 2 or more competition titles in one order.",
+    coupon: "RANK15",
+  },
+  {
+    label: "Stationery Essentials",
+    headline: "Buy 3 supply kits and unlock free doorstep delivery",
+    detail: "Applies on record files, notebooks, pens and project materials.",
+    coupon: "DELIVERFREE",
+  },
+];
+
+export const testimonials = [
+  {
+    name: "Ritika S.",
+    role: "Parent of Class 6 student",
+    quote: "Student Future made school reopening simple. We found every required title in one place and the delivery reached the same evening.",
+  },
+  {
+    name: "Aman K.",
+    role: "JEE aspirant",
+    quote: "The competition book selection feels curated, not random. I ordered my physics and mock test stack on WhatsApp and got instant confirmation.",
+  },
+  {
+    name: "Neha P.",
+    role: "School administrator",
+    quote: "Their order organization and stock clarity are excellent. It feels like a professional academic platform, not a basic bookstore.",
+  },
+];
+
+export const deliveryZones = [
+  { area: "Jainamore", time: "Same day", fee: "Free above ₹799" },
+  { area: "Phusro", time: "Same day", fee: "₹39 standard" },
+  { area: "Bokaro Steel City", time: "Next day", fee: "₹59 standard" },
+  { area: "Chas", time: "Next day", fee: "₹69 standard" },
+];
+
+export const trackingSteps = [
+  { key: "ordered", label: "Ordered", description: "Your academic essentials are confirmed and queued." },
+  { key: "packed", label: "Packed", description: "Items are quality checked and packed in our store." },
+  { key: "shipped", label: "Shipped", description: "Assigned to delivery with route and timing generated." },
+  { key: "out", label: "Out for Delivery", description: "Your order is on the way to your address." },
+  { key: "delivered", label: "Delivered", description: "Delivered successfully. Enjoy a smooth school season." },
+];
+
+export const adminMetrics = [
+  { label: "Revenue This Month", value: "₹8.42L", delta: "+18.4%", tone: "positive" },
+  { label: "Total Orders", value: "2,184", delta: "+11.2%", tone: "positive" },
+  { label: "Pending Orders", value: "76", delta: "-8.1%", tone: "positive" },
+  { label: "Delivered Orders", value: "1,942", delta: "94.8% success", tone: "neutral" },
+];
+
+export const adminOrders = [
+  { id: "SF-10824", customer: "Ritika Sharma", zone: "Jainamore", total: 2199, status: "Pending", payment: "UPI", items: 4 },
+  { id: "SF-10825", customer: "Aman Kumar", zone: "Bokaro", total: 1325, status: "Packed", payment: "Card", items: 1 },
+  { id: "SF-10826", customer: "Neha Prasad", zone: "Phusro", total: 3670, status: "Shipped", payment: "COD", items: 7 },
+  { id: "SF-10827", customer: "Divya Singh", zone: "Chas", total: 860, status: "Delivered", payment: "UPI", items: 2 },
+  { id: "SF-10828", customer: "Rahul Verma", zone: "Jainamore", total: 1499, status: "Out for Delivery", payment: "Card", items: 1 },
+  { id: "SF-10829", customer: "Sneha Das", zone: "Phusro", total: 595, status: "Delivered", payment: "UPI", items: 1 },
+  { id: "SF-10830", customer: "Karan Tiwari", zone: "Bokaro", total: 1980, status: "Pending", payment: "COD", items: 3 },
+];
+
+export const revenueSeries = [
+  { month: "Jan", value: 4.2 },
+  { month: "Feb", value: 5.1 },
+  { month: "Mar", value: 6.3 },
+  { month: "Apr", value: 7.4 },
+  { month: "May", value: 8.4 },
+  { month: "Jun", value: 7.8 },
+];
+
+export const inventoryItems = [
+  { sku: "BK-C10-MATH", name: "Class 10 Maths Master Set", stock: 42, threshold: 15, category: "School Books" },
+  { sku: "BK-JEE-PHY", name: "JEE Physics Problem Vault", stock: 18, threshold: 10, category: "Competition Books" },
+  { sku: "BK-NEET-BIO", name: "NEET Biology Elite Revision Set", stock: 25, threshold: 12, category: "Competition Books" },
+  { sku: "SUP-STAT-001", name: "Premium Stationery Success Kit", stock: 71, threshold: 20, category: "Academic Supplies" },
+  { sku: "SUP-PRAC-012", name: "Class 12 Practical File Set", stock: 29, threshold: 14, category: "Academic Supplies" },
+];
+
+export const adminCustomers = [
+  { name: "Ritika Sharma", segment: "Parent", orders: 14, ltv: "₹18,440" },
+  { name: "Aman Kumar", segment: "JEE Aspirant", orders: 6, ltv: "₹9,250" },
+  { name: "Neha Prasad", segment: "School Admin", orders: 28, ltv: "₹64,800" },
+  { name: "Rahul Verma", segment: "Class 10 Student", orders: 8, ltv: "₹11,070" },
+];
+
+export const notifications = [
+  { title: "Banner approval pending", body: "Monsoon exam campaign needs homepage activation.", time: "8 min ago" },
+  { title: "Low stock alert", body: "JEE Physics Problem Vault is nearing reorder threshold.", time: "24 min ago" },
+  { title: "WhatsApp spike", body: "31 new order inquiries came in after 6 PM.", time: "1 hour ago" },
+];
+
+export const deliveryPartners = [
+  { partner: "Rider A. Kumar", zone: "Jainamore", activeOrders: 8, eta: "25-40 mins" },
+  { partner: "Rider S. Tudu", zone: "Phusro", activeOrders: 6, eta: "35-50 mins" },
+  { partner: "Swift Express", zone: "Bokaro/Chas", activeOrders: 14, eta: "Next day" },
+];
+
+export const coupons = [
+  { code: "FUTURE10", discount: "10% off", scope: "All orders above ₹999" },
+  { code: "OPENING22", discount: "22% off", scope: "School bundle collections" },
+  { code: "RANK15", discount: "15% off", scope: "Competition books combos" },
+];
+
+export const managementCards = [
+  { title: "Product Upload", detail: "Add, edit and archive books with board-wise metadata." },
+  { title: "Banner Management", detail: "Schedule homepage banners and seasonal campaigns." },
+  { title: "Offer Management", detail: "Control discount windows, bundles and flash deals." },
+  { title: "Category Management", detail: "Maintain classes, boards, exam segments and filters." },
+  { title: "Coupon Management", detail: "Create targeted promo codes and redemption rules." },
+  { title: "Tracking Control", detail: "Update package statuses and auto-message customers." },
+  { title: "Chat Support", detail: "Manage inbound queries, response templates and SLA tags." },
+  { title: "WhatsApp Integration", detail: "Coordinate order capture flows and quick order macros." },
+];
+
+export const paymentsSummary = [
+  { channel: "UPI", share: 48 },
+  { channel: "Card", share: 27 },
+  { channel: "COD", share: 19 },
+  { channel: "Net Banking", share: 6 },
+];
+
+export const settingsGroups = [
+  { title: "Store Profile", fields: ["Store name", "Primary email", "Support phone", "Address"] },
+  { title: "Delivery Rules", fields: ["Free delivery threshold", "Same-day cutoff", "Zone surcharges", "ETA messaging"] },
+  { title: "Checkout Controls", fields: ["Coupon usage", "COD availability", "Payment labels", "Order confirmation copy"] },
+];
